@@ -2,11 +2,12 @@
 
 namespace Agenda.ConsoleApp.Entities
 {
-    public class Profissional
+    public class Professional
     {
         public int Id { get; set; }
-        public string Nome { get; set; } = "";
+        public string Name { get; set; } = "";
         public string Email { get; set; } = "";
-        public string Especialidade { get; set; } = "";
+        public string Specialty { get; set; } = "";
     }
 }
+

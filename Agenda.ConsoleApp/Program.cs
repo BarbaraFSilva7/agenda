@@ -1,30 +1,30 @@
 ﻿using Agenda.ConsoleApp.Entities;
 
-Console.WriteLine("Bem-Vindo ao sistema agenda!");
+Console.WriteLine("Welcome to Agenda system!");
 
-Profissional maria = new Profissional();
+Professional maria = new Professional();
 
     maria.Id = 1;
-    maria.Nome = "Maria Oliveira";
-    maria.Email = "maria@exemplo.com";
-    maria.Especialidade = "Fisioterapia";
+    maria.Name = "Maria Oliveira";
+    maria.Email = "maria@example.com";
+    maria.Specialty = "Physical Therapy";
 
-Profissional ana = new Profissional();
+Professional ana = new Professional();
     ana.Id = 2;
-    ana.Nome = "Ana Santos";
-    ana.Email = "ana@exemplo.com";
-    ana.Especialidade = "Psicologia";
+    ana.Name = "Ana Santos";
+    ana.Email = "ana@example.com";
+    ana.Specialty = "Psychology";
 
-//Object Initializer (inicializador de objeto)
-Profissional pedro = new Profissional()
+//Object Initializer 
+Professional pedro = new Professional()
 {
     Id = 3,
-    Nome = "Pedro Almeida",
-    Email = "pedro@exemplo.com",
-    Especialidade = "Nutrição"
+    Name = "Pedro Almeida",
+    Email = "pedro@example.com",
+    Specialty = "Nutrition"
 };
     
 
-Console.WriteLine($"{ maria.Nome} - {maria.Especialidade}");
-Console.WriteLine($"{ana.Nome} - {ana.Especialidade}");
-Console.WriteLine($"{pedro.Nome} - {pedro.Especialidade}");
+Console.WriteLine($"{ maria.Name} - {maria.Specialty}");
+Console.WriteLine($"{ana.Name} - {ana.Specialty}");
+Console.WriteLine($"{pedro.Name} - {pedro.Specialty}");
